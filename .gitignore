@@ -1,0 +1,6 @@
+.unity/*
+.vs/*
+*.csproj.user
+*.suo
+bin/*
+obj/*
