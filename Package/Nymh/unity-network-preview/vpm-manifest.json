@@ -1,0 +1,16 @@
+﻿{
+  "name": "com.nymh.vrc-unity-network-preview",
+  "version": "1.0.0",
+  "displayName": "Unity Network Preview",
+  "description": "Compare local and remote Avatar all within Unity's Play Mode.",
+  "unity": "2022.3",
+  "vpmDependencies": {
+    "com.vrchat.avatars": "3.10.4",
+    "vrchat.blackstartx.gesture-manager": "3.9.9"
+  },
+  "author": {
+    "name": "Nymh",
+    "email": "nymhavis@gmail.com",
+    "url": "https://github.com/Nymmh/vrc-unity-network-preview"
+  }
+}
