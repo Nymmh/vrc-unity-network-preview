@@ -1,12 +1,12 @@
 ﻿{
   "name": "com.nymh.vrc-unity-network-preview",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Unity Network Preview",
-  "description": "Compare local and remote Avatar all within Unity's Play Mode.",
+  "description": "Now you can compare your VRChat avatar's controller's with a simulated network clone directly in Unity! No more having your friend stream their VRC to you while you switch toggles trying to figure out why it won't work.\n\nGo into Play Mode with Gesture Manager -> Tools -> Nymh -> Avatar Network Preview",
   "unity": "2022.3",
   "vpmDependencies": {
-    "com.vrchat.avatars": "3.10.4",
-    "vrchat.blackstartx.gesture-manager": "3.9.9"
+    "com.vrchat.avatars": ">=3.10.4",
+    "vrchat.blackstartx.gesture-manager": ">=3.9.9"
   },
   "author": {
     "name": "Nymh",
